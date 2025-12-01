@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 AI Kahoot - Gharsallah & Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Title Screen -->
+        <div id="start-screen">
+            <h1>🤖 Artificial Intelligence Kahoot</h1>
+            <p>By Gharsallah Noeim & Ahmed Jaafar</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <!-- Question Screen -->
+        <div id="question-screen" style="display:none;">
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <div class="question-header">
+                <span id="question-number"></span>
+                <h2 id="question-text"></h2>
+            </div>
+            <div id="answers-container"></div>
+            <div id="timer">30s</div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" style="display:none;">
+            <h1 id="final-score"></h1>
+            <p id="score-text"></p>
+            <button id="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
